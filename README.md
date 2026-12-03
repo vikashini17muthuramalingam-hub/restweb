@@ -553,10 +553,10 @@ body {
 
 ## OUTPUT:
 
-![alt text](<Screenshot (41).png>) 
-![alt text](<Screenshot (42).png>) 
-![alt text](<Screenshot (43).png>)
-![alt text](<Screenshot (44).png>) 
+ ![alt text](<Screenshot (45).png>) 
+ ![alt text](<Screenshot (46).png>) 
+ ![alt text](<Screenshot (47).png>)
+ ![alt text](<Screenshot (48).png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
