@@ -554,7 +554,8 @@ body {
 ## OUTPUT:
 
  ![alt text](<Screenshot (45).png>) 
-  ![alt text](<Screenshot 2026-12-05 142433.png>)
+ <img width="1255" height="900" alt="Screenshot 2026-12-05 142433" src="https://github.com/user-attachments/assets/33cc1fc7-d759-4e83-89d1-54486a733210" />
+
  ![alt text](<Screenshot (47).png>)
  ![alt text](<Screenshot (48).png>)
 
